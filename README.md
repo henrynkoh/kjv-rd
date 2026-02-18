@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rightly Dividing the Word of Truth
 
-## Getting Started
+A Next.js app that presents Bible verses aligned with **2 Timothy 2:15** (KJV):
 
-First, run the development server:
+> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
+
+**KJV only** · **흠정역 한글성경전서** · Tables by category · No other sources
+
+---
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Documentation
 
-## Learn More
+| Doc | Description |
+|-----|--------------|
+| [**QUICKSTART**](QUICKSTART.md) | Get running in under a minute |
+| [**TUTORIAL**](TUTORIAL.md) | Step-by-step from install to first edit |
+| [**MANUAL**](MANUAL.md) | Full user manual (features, editing, scripts, troubleshooting) |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Sources
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **English:** King James Version (KJV) only — no other English sources.
+- **Korean:** 흠정역 한글성경전서 (Korean Revised Version). Verify or replace the Korean text in `src/data/verses.ts` against your print copy if needed.
 
-## Deploy on Vercel
+## Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **95+ verses** aligned with 2 Timothy 2:15, no duplicates.
+- **11 categories** (The Charge, The Word of Truth, Treasuring the Word, Meditation, Learning, Not Ashamed, Lamp & Light, Searching & Receiving, Living by the Word, Sword / Read & Keep, Psalm 119).
+- **Table layout:** Reference | KJV | 흠정역 한글성경전서.
+- Styling in the spirit of traditional Bible typography (serif, clear hierarchy).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Edit verses
+
+Edit **`src/data/verses.ts`** to add verses, change categories, or update Korean text from 흠정역 한글성경전서.
+
+## GitHub link (landing page)
+
+The bottom-right button links to GitHub. Set your repo URL in **`src/config/site.ts`** (`githubUrl`).
+
+## Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start dev server |
+| `npm run build` | Build for production |
+| `npm start` | Run production server |
+| `npm run lint` | Run ESLint |
+
+## Marketing copy
+
+Ready-to-use text for **Facebook**, **Instagram**, **Threads**, **Blogger**, **Naver Blog**, **Tistory**, **WordPress**, **newsletter**, and **email** is in the **[marketing/](marketing/)** folder. Replace `[YOUR_URL]` with your live app URL.
